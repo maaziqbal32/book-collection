@@ -85,7 +85,7 @@ useEffect(() => {
         <div className="rounded-2xl border border-white/10 bg-slate-900 p-6 shadow-2xl shadow-black/30 sm:p-7">
           <div className="mb-5">
             <h2 className="text-xl font-bold text-white">
-              Add New Book
+              Add New Book here
             </h2>
             <p className="mt-1 text-sm text-slate-400">
               Enter the details to add a book to your collection.
