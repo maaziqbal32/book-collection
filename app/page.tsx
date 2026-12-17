@@ -88,7 +88,7 @@ useEffect(() => {
               Add New Book 
             </h2>
             <p className="mt-1 text-sm text-slate-400">
-              Enter the details to add a book to your collection.
+              Enter the details to add a book to your collection list.
             </p>
           </div>
 
