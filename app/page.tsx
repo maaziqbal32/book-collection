@@ -79,7 +79,7 @@ useEffect(() => {
     <div className="flex min-h-screen items-center justify-center bg-slate-950 px-4 py-5 sm:px-6">
       <div className="w-full max-w-lg">
         <h1 className="mb-6 text-center text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
-          Books <span className="text-blue-500">Collection</span>
+          Books <span className="text-blue-500">Collection Here</span>
         </h1>
 
         <div className="rounded-2xl border border-white/10 bg-slate-900 p-6 shadow-2xl shadow-black/30 sm:p-7">
