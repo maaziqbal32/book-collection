@@ -168,7 +168,7 @@ useEffect(() => {
                       )
                     }
                   >
-                    Update
+                    Update Now
                   </button>
                 </div>
               </div>
